@@ -20,6 +20,36 @@
 
  function classifyAge(n) {
   // FAÇA AQUI
+
+  let idade = Number(n);
+
+  if(Number.isNaN(idade)){
+    throw new TypeError;
+  }
+
+  if(idade < 0){
+    throw new RangeError;
+  }
+
+  if (idade >= 0 && idade <= 12) {
+    
+    return "crianca";
+  }
+
+  if (idade > 12 && idade <= 17) {
+    
+    return "adolescente";
+  }
+
+  if (idade > 17 && idade <= 59) {
+    
+    return "adulto";
+  }
+
+  if(idade > 59){
+
+    return "idoso";
+  }
 }
 
 module.exports={classifyAge}

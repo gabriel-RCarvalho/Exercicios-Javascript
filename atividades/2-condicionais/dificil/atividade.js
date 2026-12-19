@@ -26,6 +26,64 @@
  */
 function validatePassword(pwd) {
   // FAÇA AQUI
+
+  if(typeof pwd !== "string"){
+    throw new TypeError();
+  }
+
+  let res = new Object();
+  res.valid = true;
+  res.reasons = [];
+
+  let tamanho = pwd.length;
+  let maiuscula = /[A-Z]/.test(pwd);
+  let minuscula = /[a-z]/.test(pwd);
+  let numero = /[0-9]/.test(pwd);
+  let especial = /[^a-zA-Z0-9 ]/.test(pwd);
+  let espaco = /\s/.test(pwd);
+
+
+  if(tamanho < 8){
+
+    res.valid = false;
+    res.reasons.push("min_length");
+  }
+
+  if(minuscula == false){
+
+    res.valid = false;
+    res.reasons.push("missing_lowercase");
+  }
+
+  if(maiuscula == false){
+
+    res.valid = false;
+    res.reasons.push("missing_uppercase");
+  }
+
+  if(numero == false){
+
+    res.valid = false;
+    res.reasons.push("missing_digit");
+  }
+
+  if(especial == false){
+
+    res.valid = false;
+    res.reasons.push("missing_special");
+  }
+
+  if(espaco == true){
+
+    res.valid = false;
+    res.reasons.push("has_whitespace");
+  }
+
+  if(res.reasons.length == 0){
+    res.reasons = null;
+  }
+
+  return res;
 }
 
 module.exports={validatePassword}

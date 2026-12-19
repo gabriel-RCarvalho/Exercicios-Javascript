@@ -16,6 +16,48 @@
 
 function energyBill(kwh) {
   // FAÇA AQUI
+
+    kwh = Number(kwh);
+
+    if(Number.isNaN(kwh)){
+    throw new TypeError();
+  }
+
+  if(kwh < 0){
+    throw new RangeError();
+  }
+
+  let total = 0;
+  let aux;
+
+  while (kwh > 0) {
+    
+
+    if(kwh > 200){
+
+      aux = kwh - 200;
+      total += (aux * 1.2);
+
+      kwh = kwh - aux;
+    }
+
+    if(kwh > 100 && kwh <= 200){
+      
+      aux = kwh - 100;
+      total += (aux * 0.75);
+
+      kwh = kwh - aux;
+    }
+
+    if(kwh <= 100){
+      
+      total += (kwh * 0.5);
+
+      kwh = 0;
+    }
+  }
+
+  return total;
 }
 
 module.exports={energyBill}
