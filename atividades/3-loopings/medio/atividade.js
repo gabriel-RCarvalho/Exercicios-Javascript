@@ -20,6 +20,24 @@
 
  function flatten1(arr) {
   // FAÇA AQUI
+
+  let novoArray = [];
+  let valor;
+
+  for (const elemento of arr) {
+    
+      if(Array.isArray(elemento)){
+
+        for (const elemnt of elemento) {
+        novoArray.push(elemnt);
+      }
+    }
+    else{
+      novoArray.push(elemento);
+    }
+  }
+
+  return novoArray;
 }
 
 module.exports={flatten1}

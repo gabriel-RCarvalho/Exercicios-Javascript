@@ -19,6 +19,19 @@
 
 function sumArray(nums) {
   // FAÇA AQUI
+
+  let soma = 0;
+
+  for (const element of nums) {
+
+    let valor = Number(element);
+
+    if (Number.isFinite(valor) && !Number.isNaN(valor)) {
+        soma += valor;
+    }
+}
+
+  return soma;
 }
 
 module.exports={sumArray}
