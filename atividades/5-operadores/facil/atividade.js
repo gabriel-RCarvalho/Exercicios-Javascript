@@ -12,6 +12,35 @@
 
 function calc(a, b, op) {
   //FAÇA AQUI
+
+  a = Number(a);
+  b = Number(b);
+
+  if (Number.isNaN(a) || Number.isNaN(b) || typeof a != "number" || typeof b != "number") {
+
+    throw new TypeError;
+  }
+
+  if (op === "/" && b === 0) {
+    return null;
+  }
+
+  if (op == "+") {
+
+    return a + b;
+  }
+  else if (op == "-") {
+
+    return a - b;
+  }
+  else if (op == "*") {
+
+    return a * b;
+  }
+  else if (op == "/") {
+
+    return a / b;
+  }
 }
 
-module.exports={calc}
+module.exports = { calc }
