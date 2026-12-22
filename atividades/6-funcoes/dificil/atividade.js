@@ -16,6 +16,28 @@
 
 function compose(...fns) {
   // FAÇA AQUI
+
+  for (const element of fns) {
+
+    if (typeof element != "function") {
+
+      throw new TypeError;
+    }
+  }
+
+  if (fns.length === 0) {
+    return (...args) => args[0];
+  }
+
+  return function (...args) {
+
+    let res = fns[fns.length - 1].apply(this, args);
+
+    for (let i = fns.length - 2; i >= 0; i--) {
+      res = fns[i].call(this, res);
+    }
+    return res;
+  }
 }
 
-module.exports={compose}
+module.exports = { compose }
