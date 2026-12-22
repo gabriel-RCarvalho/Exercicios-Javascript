@@ -23,8 +23,39 @@
  *
  */
 
- function deepGet(obj, path) {
+function deepGet(obj, path) {
   // FAÇA AQUI
+
+  if (obj == null || typeof obj != "object") {
+    throw new TypeError;
+  }
+
+  if (typeof path != "string") {
+
+    throw new TypeError;
+  }
+
+  if (path == '' || path == null) {
+    return obj;
+  }
+
+  let reg = /[a-zA-Z0-9_]+/g;
+  let rota = path;
+
+  rota = rota.match(reg);
+
+
+  let atual = obj;
+  for (const element of rota) {
+
+    if (atual == null) {
+      return undefined;
+    }
+
+    atual = atual[element];
+  }
+
+  return atual;
 }
 
-module.exports={deepGet}
+module.exports = { deepGet }
