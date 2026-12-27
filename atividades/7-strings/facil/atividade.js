@@ -11,6 +11,23 @@
 
 function reverse(s) {
   //FAÇA AQUI
+
+  if (typeof s != "string") {
+
+    throw new TypeError;
+  }
+
+  let rev = "";
+  let lista = Array.from(s);
+
+
+  for (let i = lista.length - 1; i >= 0; i--) {
+    const element = lista[i];
+
+    rev += element;
+  }
+
+  return rev;
 }
 
-module.exports={reverse}
+module.exports = { reverse }

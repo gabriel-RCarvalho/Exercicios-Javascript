@@ -14,8 +14,16 @@
  *
  */
 
- function merge(a, b) {
+function merge(a, b) {
   // FAÇA AQUI
+
+  if (a == null || typeof a != "object" || b == null || typeof b != "object") {
+
+    throw new TypeError;
+  }
+
+  let obj = { ...a, ...b };
+  return obj;
 }
 
-module.exports={merge}
+module.exports = { merge }

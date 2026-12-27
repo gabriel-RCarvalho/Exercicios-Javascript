@@ -16,6 +16,63 @@
 
 function sortBy(items, ...criteria) {
   //FAÇA AQUI
+
+  let copia = [...items];
+
+  copia.sort((a, b) => {
+    for (const element of criteria) {
+
+      if (a[element[0]] == null) {
+
+        return 1;
+      }
+
+      if (b[element[0]] == null) {
+
+        return -1;
+      }
+
+      if (element[1] === "ascendente") {
+
+        if (typeof a[element[0]] == "number" && typeof b[element[0]] == "number") {
+
+          if ((a[element[0]] - b[element[0]]) != 0) {
+
+            return a[element[0]] - b[element[0]];
+          }
+        }
+        else if (typeof a[element[0]] == "string" && typeof b[element[0]] == "string") {
+
+          if (a[element[0]].localeCompare(b[element[0]]) != 0) {
+
+            return a[element[0]].localeCompare(b[element[0]]);
+          }
+        }
+      }
+
+      if (element[1] === "descendente") {
+
+        if (typeof a[element[0]] == "number" && typeof b[element[0]] == "number") {
+
+          if ((b[element[0]] - a[element[0]]) != 0) {
+
+            return b[element[0]] - a[element[0]];
+          }
+        }
+        else if (typeof a[element[0]] == "string" && typeof b[element[0]] == "string") {
+
+          if (b[element[0]].localeCompare(a[element[0]]) != 0) {
+
+            return b[element[0]].localeCompare(a[element[0]]);
+          }
+        }
+      }
+    }
+
+    return 0;
+  });
+
+  return copia;
 }
 
-module.exports={sortBy}
+module.exports = { sortBy };

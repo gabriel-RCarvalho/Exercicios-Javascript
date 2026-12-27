@@ -14,6 +14,14 @@
 
 function countKeys(obj) {
   // FAÇA AQUI
+
+  if (obj == null || obj == undefined || typeof obj != "object") {
+    throw new TypeError;
+  }
+
+  let propriedades = Object.keys(obj).length;
+
+  return propriedades;
 }
 
-module.exports={countKeys}
+module.exports = { countKeys }
