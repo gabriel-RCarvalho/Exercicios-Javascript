@@ -13,7 +13,6 @@
  *
  */
 
-//tirei o export
 function add(a) {
   // FAÇA AQUI
 
