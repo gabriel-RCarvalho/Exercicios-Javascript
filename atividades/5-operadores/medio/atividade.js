@@ -13,7 +13,6 @@
  * quando alguma parte não é número inteiro ≥ 0
  */
 function compareSemver(a, b) {
-  // FAÇA AQUI
 
   let partesA = a.split(".");
   let partesB = b.split(".");

@@ -13,7 +13,6 @@
  */
 
 function extractEmails(text) {
-  // FAÇA AQUI
 
   if (typeof text != "string") {
     throw new TypeError;

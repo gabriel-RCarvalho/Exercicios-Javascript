@@ -8,8 +8,6 @@
  */
 
 function normalizeUser(input) {
-  // TODO: não mutar `input`; retorne um novo objeto
-  // Dicas úteis (não obrigatório usar):
 
   const safe = (v) => (v == null ? '' : String(v));
   const toIntOrNull = (v) => { const n = Number(v); return Number.isInteger(n) ? n : null; };
@@ -21,28 +19,28 @@ function normalizeUser(input) {
   let email = safe(input.email);
   let idade = toIntOrNull(safe(input.age));
 
-  if(email == ''){
+  if (email == '') {
     email = null;
     info.email = email;
   }
-  else{
+  else {
     info.email = email.toLowerCase();
   }
 
-  if(nome == ''){
+  if (nome == '') {
     nome = null;
   }
   info.name = nome;
 
-  if(idade == 0 || idade == ''){
+  if (idade == 0 || idade == '') {
     idade = null;
     info.age = idade;
   }
-  else{
+  else {
     info.age = Number(idade);
   }
 
   return info;
 }
 
-module.exports={normalizeUser}
+module.exports = { normalizeUser }

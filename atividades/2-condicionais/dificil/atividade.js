@@ -25,9 +25,9 @@
  * Se não houver reasons, coloque reasons:null
  */
 function validatePassword(pwd) {
-  // FAÇA AQUI
 
-  if(typeof pwd !== "string"){
+
+  if (typeof pwd !== "string") {
     throw new TypeError();
   }
 
@@ -43,47 +43,47 @@ function validatePassword(pwd) {
   let espaco = /\s/.test(pwd);
 
 
-  if(tamanho < 8){
+  if (tamanho < 8) {
 
     res.valid = false;
     res.reasons.push("min_length");
   }
 
-  if(minuscula == false){
+  if (minuscula == false) {
 
     res.valid = false;
     res.reasons.push("missing_lowercase");
   }
 
-  if(maiuscula == false){
+  if (maiuscula == false) {
 
     res.valid = false;
     res.reasons.push("missing_uppercase");
   }
 
-  if(numero == false){
+  if (numero == false) {
 
     res.valid = false;
     res.reasons.push("missing_digit");
   }
 
-  if(especial == false){
+  if (especial == false) {
 
     res.valid = false;
     res.reasons.push("missing_special");
   }
 
-  if(espaco == true){
+  if (espaco == true) {
 
     res.valid = false;
     res.reasons.push("has_whitespace");
   }
 
-  if(res.reasons.length == 0){
+  if (res.reasons.length == 0) {
     res.reasons = null;
   }
 
   return res;
 }
 
-module.exports={validatePassword}
+module.exports = { validatePassword }

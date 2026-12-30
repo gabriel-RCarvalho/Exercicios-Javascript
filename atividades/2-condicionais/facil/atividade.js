@@ -18,38 +18,38 @@
  *
  */
 
- function classifyAge(n) {
-  // FAÇA AQUI
+function classifyAge(n) {
+
 
   let idade = Number(n);
 
-  if(Number.isNaN(idade)){
+  if (Number.isNaN(idade)) {
     throw new TypeError;
   }
 
-  if(idade < 0){
+  if (idade < 0) {
     throw new RangeError;
   }
 
   if (idade >= 0 && idade <= 12) {
-    
+
     return "crianca";
   }
 
   if (idade > 12 && idade <= 17) {
-    
+
     return "adolescente";
   }
 
   if (idade > 17 && idade <= 59) {
-    
+
     return "adulto";
   }
 
-  if(idade > 59){
+  if (idade > 59) {
 
     return "idoso";
   }
 }
 
-module.exports={classifyAge}
+module.exports = { classifyAge }

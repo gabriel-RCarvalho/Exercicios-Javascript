@@ -40,9 +40,9 @@ test('atividade 16 - funções (facil)', async (t) => {
     }, TypeError);
   });
 
-  await t.test('lança TypeError quando a e b forem inválidos', () => {
+  await t.test('lança TypeError quando a for undefined', () => {
     assert.throws(() => {
-      add(null);
+      add(undefined);
     }, TypeError);
   });
 

@@ -19,7 +19,6 @@
  */
 
 function flatten1(arr) {
-  // FAÇA AQUI
 
   let novoArray = [];
 

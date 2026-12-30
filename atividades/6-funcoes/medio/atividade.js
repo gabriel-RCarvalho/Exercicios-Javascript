@@ -13,7 +13,6 @@
  */
 
 function memo(fn) {
-  // FAÇA AQUI
 
   if (typeof fn != "function") {
 

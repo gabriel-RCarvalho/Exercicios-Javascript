@@ -24,7 +24,6 @@
  */
 
 function deepGet(obj, path) {
-  // FAÇA AQUI
 
   if (obj == null || typeof obj != "object") {
     throw new TypeError;

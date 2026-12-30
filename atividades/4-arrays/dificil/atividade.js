@@ -15,7 +15,6 @@
  */
 
 function sortBy(items, ...criteria) {
-  //FAÇA AQUI
 
   let copia = [...items];
 

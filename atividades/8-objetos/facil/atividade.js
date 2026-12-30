@@ -13,7 +13,6 @@
  */
 
 function countKeys(obj) {
-  // FAÇA AQUI
 
   if (obj == null || obj == undefined || typeof obj != "object") {
     throw new TypeError;

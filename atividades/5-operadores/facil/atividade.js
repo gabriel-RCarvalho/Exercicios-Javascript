@@ -11,7 +11,6 @@
  */
 
 function calc(a, b, op) {
-  //FAÇA AQUI
 
   a = Number(a);
   b = Number(b);

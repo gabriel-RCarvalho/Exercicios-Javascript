@@ -15,7 +15,6 @@
  */
 
 function merge(a, b) {
-  // FAÇA AQUI
 
   if (a == null || typeof a != "object" || b == null || typeof b != "object") {
 

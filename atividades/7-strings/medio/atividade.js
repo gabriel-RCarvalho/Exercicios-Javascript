@@ -12,7 +12,6 @@
  */
 
 function slugify(s) {
-  // FAÇA AQUI
 
   if (typeof s != "string") {
     throw new TypeError;

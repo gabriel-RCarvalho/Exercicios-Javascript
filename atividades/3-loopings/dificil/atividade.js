@@ -25,33 +25,33 @@
  */
 
 function fizzbuzz(a, b) {
-  // TODO: implemente
+
 
   let A = Number(a);
   let B = Number(b);
 
-  if(Number.isNaN(A) || Number.isNaN(B)){
+  if (Number.isNaN(A) || Number.isNaN(B)) {
     throw new TypeError;
   }
 
-  if(A > B){
+  if (A > B) {
     throw new RangeError;
   }
 
   let arr = [];
 
   for (let i = A; i <= B; i++) {
-    
-    if(i % 15 == 0){
-        arr.push("FizzBuzz");
+
+    if (i % 15 == 0) {
+      arr.push("FizzBuzz");
     }
-    else if(i % 5 == 0){
-        arr.push("Buzz");
+    else if (i % 5 == 0) {
+      arr.push("Buzz");
     }
-    else if(i % 3 == 0){
-        arr.push("Fizz");
+    else if (i % 3 == 0) {
+      arr.push("Fizz");
     }
-    else{
+    else {
       arr.push(i);
     }
   }
@@ -59,4 +59,4 @@ function fizzbuzz(a, b) {
   return arr;
 }
 
-module.exports={fizzbuzz}
+module.exports = { fizzbuzz }
