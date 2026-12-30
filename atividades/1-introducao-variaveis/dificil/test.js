@@ -5,7 +5,7 @@ const { normalizeUser } = require('./atividade');//caminho da atividade a ser co
 //const{funçãoDeResposta} = require(./arquivoDaResposta)
 
 test('atividade 03 - introdução a variaveis (DIFÍCIL)', async (t) => {
-  await t.test('{"  pedro", emAil@eMail.com, 21 }', () => {
+  await t.test('{"  pedro", emAil@email.com, 21 }', () => {
     assert.deepStrictEqual(normalizeUser({
       name:"  pedro",
       email:"emAil@email.com",

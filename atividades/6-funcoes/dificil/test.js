@@ -5,7 +5,8 @@ const { compose } = require('./atividade');//caminho da atividade a ser corrigid
 //const{funçãoDeResposta} = require(./arquivoDaResposta)
 
 test('atividade 18 - funcoes (DIFICIL)', async (t) => {
-   const dobro = (x) => x * 2;
+  await t.test('compõe funções da direita para a esquerda', () => {
+    const dobro = (x) => x * 2;
     const soma3 = (x) => x + 3;
     const menos1 = (x) => x - 1;
 
@@ -59,4 +60,5 @@ test('atividade 18 - funcoes (DIFICIL)', async (t) => {
       compose((x) => x + 1, 123, (x) => x * 2);
     }, TypeError);
   });
+});
   
