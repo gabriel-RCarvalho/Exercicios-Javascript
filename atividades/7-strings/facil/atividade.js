@@ -10,7 +10,6 @@
  */
 
 function reverse(s) {
-  //FAÇA AQUI
 
   if (typeof s != "string") {
 

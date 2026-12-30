@@ -14,7 +14,6 @@
  */
 
 function groupBy(items, key) {
-  //FAÇA AQUI
 
   let obj = new Object();
   let chaves = [];
@@ -22,11 +21,11 @@ function groupBy(items, key) {
 
   for (const element of items) {
 
-    if(element[key] === null){
+    if (element[key] === null) {
 
       chaves.push("null");
     }
-    else if(element[key] === undefined){
+    else if (element[key] === undefined) {
 
       chaves.push("undefined");
     }
@@ -37,17 +36,17 @@ function groupBy(items, key) {
   }
 
   for (const chave of chaves) {
-    
+
     obj[chave] = [];
 
     for (const element of items) {
-      
+
       if ((element[key] === null && chave == "null") || (element[key] === undefined && chave == "undefined")) {
-        
+
         obj[chave].push(element);
       }
-      else if(element[key] == chave){
-        
+      else if (element[key] == chave) {
+
         obj[chave].push(element);
       }
     }
@@ -56,4 +55,4 @@ function groupBy(items, key) {
   return obj;
 }
 
-module.exports={groupBy}
+module.exports = { groupBy }

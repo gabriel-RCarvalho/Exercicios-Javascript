@@ -14,8 +14,6 @@
  */
 
 function add(a) {
-  // FAÇA AQUI
-
 
   if (a == null) {
     throw new TypeError;

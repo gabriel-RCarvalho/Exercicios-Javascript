@@ -10,16 +10,15 @@
  */
 
 function toCelsius(f) {
-  // FAÇA AQUI
 
   try {
 
     f = Number(f);
-    let celsius = (f - 32) * 5/9;
+    let celsius = (f - 32) * 5 / 9;
     return celsius;
-    
+
   } catch (error) {
-    
+
     return error;
   }
 }
@@ -29,18 +28,18 @@ function toCelsius(f) {
  * Fórmula: F = C * 9/5 + 32
  */
 function toFahrenheit(c) {
-  // FAÇA AQUI
 
-    try {
+
+  try {
 
     c = Number(c);
-    let fah = c * 9/5 + 32;
+    let fah = c * 9 / 5 + 32;
     return fah;
-    
+
   } catch (error) {
-    
+
     return error;
   }
 }
 
-module.exports={toCelsius, toFahrenheit};
+module.exports = { toCelsius, toFahrenheit };

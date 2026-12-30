@@ -15,7 +15,6 @@
  */
 
 function compose(...fns) {
-  // FAÇA AQUI
 
   for (const element of fns) {
 

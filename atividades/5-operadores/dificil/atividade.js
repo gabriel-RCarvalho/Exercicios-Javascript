@@ -12,7 +12,6 @@
  */
 
 function evalExpr(expr) {
-  // TODO: implemente
   // Sugestão de roteiro (Shunting-Yard):
   //
   // 1) tokenize(expr): transforma em tokens {type: 'num'|'op'|'(' | ')', value: string}
