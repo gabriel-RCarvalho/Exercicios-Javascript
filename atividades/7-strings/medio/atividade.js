@@ -11,7 +11,7 @@
  *
  */
 
-export function slugify(s) {
+function slugify(s) {
   // FAÇA AQUI
 }
 

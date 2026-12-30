@@ -5,7 +5,8 @@ const { memo } = require('./atividade');//caminho da atividade a ser corrigida p
 //const{funçãoDeResposta} = require(./arquivoDaResposta)
 
 test('atividade 17 - funcoes (médio)', async (t) => {
-   assert.throws(() => {
+  await t.test('lança TypeError quando fn não for função', () => {
+    assert.throws(() => {
       memo(123);
     }, TypeError);
   });
@@ -75,3 +76,4 @@ test('atividade 17 - funcoes (médio)', async (t) => {
     assert.strictEqual(fn(circular), 42);
     assert.strictEqual(chamadas, 2);
   });
+});

@@ -13,7 +13,7 @@
  *
  */
 
-export function add(a) {
+function add(a) {
   // FAÇA AQUI
 }
 

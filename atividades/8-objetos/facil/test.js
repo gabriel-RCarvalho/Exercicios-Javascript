@@ -1,7 +1,7 @@
 const test = require('node:test');
 const assert = require('node:assert/strict');
 
-const {reverse} = require('./atividade');//caminho da atividade a ser corrigida por esse arquivo em especifico
+const { countKeys } = require('./atividade');//caminho da atividade a ser corrigida por esse arquivo em especifico
 //const{funçãoDeResposta} = require(./arquivoDaResposta)
 
 test('atividade 22 objetos (facil)', async (t) => {

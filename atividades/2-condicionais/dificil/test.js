@@ -2,7 +2,6 @@ const test = require('node:test');
 const assert = require('node:assert/strict');
 
 const { validatePassword } = require('./atividade');//caminho da atividade a ser corrigida por esse arquivo em especifico
-const { devNull } = require('node:os');
 //const{funçãoDeResposta} = require(./arquivoDaResposta)
 
 test('atividade 6 - condicional (DIFICIL)', async (t) => {

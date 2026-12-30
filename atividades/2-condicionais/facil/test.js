@@ -10,7 +10,7 @@ test('atividade 4 - condicional (facil)', async (t) => {
   });
 
   await t.test('-1', () => {
-    assert.throws(classifyAge(-1), RangeError);
+    assert.throws(() => classifyAge(-1), RangeError);
   });
 
   await t.test('10', () => {
@@ -26,7 +26,7 @@ test('atividade 4 - condicional (facil)', async (t) => {
   });
 
   await t.test('aaaa', () => {
-    assert.throws(classifyAge("aaaa"), TypeError);
+    assert.throws(() => classifyAge("aaaa"), TypeError);
   });
 
 

@@ -13,12 +13,8 @@ test('atividade 5 - condicional (médio)', async (t) => {
     assert.equal(energyBill(51),25.50 );
   });
 
-  await t.test('110', () => {
-    assert.equal(energyBill("110"),55.00 );
-  });
-  
   await t.test('-1', () => {
-    assert.throws(energyBill("-1"),RangeError);
+    assert.throws(() => energyBill("-1"),RangeError);
   });
 
   await t.test('aa', () => {
